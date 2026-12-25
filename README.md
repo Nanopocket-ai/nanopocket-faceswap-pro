@@ -4,7 +4,7 @@
 
 ### Swap one person or everyone in the picture. The hair, the pose, the light and whatever is in front of the face stay.
 
-[![Try FaceSwap Pro 1.0](https://img.shields.io/badge/Try_FaceSwap_Pro_1.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/faceswap-pro/index.html) [![Examples and how it works](https://img.shields.io/badge/Examples_and_how_it_works-5b6cff?style=for-the-badge)](https://nanopocket.ai/faceswap-pro) [![Specifications](https://img.shields.io/badge/Specifications-5b6cff?style=for-the-badge)](https://nanopocket.ai/docs/faceswap-pro) [![Want the hair to change too? HeadSwap Pro 2.0](https://img.shields.io/badge/Want_the_hair_to_change_too%3F_HeadSwap_Pro_2.0-5b6cff?style=for-the-badge)](https://nanopocket.ai/headswap-pro) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/TPxzySnxXrE)
+[![Try FaceSwap Pro 1.0](https://img.shields.io/badge/Try_FaceSwap_Pro_1.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/faceswap-pro/index.html) [![Tutorial: face swap a group photo, step by step (3:36)](https://img.shields.io/badge/Tutorial%3A_face_swap_a_group_photo%2C_step_by_step_%283%3A36%29-5b6cff?style=for-the-badge)](https://youtu.be/nMrj3uF4Spc) [![Examples and how it works](https://img.shields.io/badge/Examples_and_how_it_works-5b6cff?style=for-the-badge)](https://nanopocket.ai/faceswap-pro) [![Specifications](https://img.shields.io/badge/Specifications-5b6cff?style=for-the-badge)](https://nanopocket.ai/docs/faceswap-pro) [![Want the hair to change too? HeadSwap Pro 2.0](https://img.shields.io/badge/Want_the_hair_to_change_too%3F_HeadSwap_Pro_2.0-5b6cff?style=for-the-badge)](https://nanopocket.ai/headswap-pro) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/TPxzySnxXrE)
 
 </div>
 
@@ -31,6 +31,7 @@ Nano FaceSwap Pro 1.0 is our newest photo face swap, a new model that runs in yo
 ## 🚀 Try it now
 
 - **Try FaceSwap Pro 1.0: [nanopocket.ai/faceswap-pro/index.html](https://nanopocket.ai/faceswap-pro/index.html)**
+- **Tutorial: face swap a group photo, step by step (3:36): [youtu.be/nMrj3uF4Spc](https://youtu.be/nMrj3uF4Spc)**
 - **Examples and how it works: [nanopocket.ai/faceswap-pro](https://nanopocket.ai/faceswap-pro)**
 - **Specifications: [nanopocket.ai/docs/faceswap-pro](https://nanopocket.ai/docs/faceswap-pro)**
 - **Want the hair to change too? HeadSwap Pro 2.0: [nanopocket.ai/headswap-pro](https://nanopocket.ai/headswap-pro)**
